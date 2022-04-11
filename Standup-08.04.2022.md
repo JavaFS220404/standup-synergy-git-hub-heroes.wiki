@@ -1,4 +1,3 @@
-# 08.04.2022
 # **Silvan Großkreutz**
 Yesterday after the lecture I review the notes of the lecture and pulled the demos from the github. After that I headed to Hackrrank to do some math problem solving. On the weekend I want to prepare for the Tests on monday, begin with the Solo project and maybe solve some problems on the hackerrank website.
 
