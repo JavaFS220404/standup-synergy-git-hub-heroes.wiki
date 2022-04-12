@@ -8,5 +8,5 @@ During the weekend I reviewed the materials that we did last week. Also started 
 # **Andres Pereira**
 I learned about control flow statements in Java such as if/else, while loops, for loops, and switch statements, also about using Scanner, constructors, and inheritance. I started to organise the way I will approach the coding for the project. Today I will do the quiz and start coding for the project.
 
-# **Vijaya**
+# **Vijaya Daram**
 Friday i have analysed line by line Thursday demo. During the weekend practiced UNIX commands and reviewed all notes. Enrolled Hackerrank and started small challenges
