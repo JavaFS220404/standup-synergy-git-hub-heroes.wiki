@@ -7,6 +7,6 @@ Yesterday I looked over the project and try to understand how I have to divide i
 # **Andres Pereira**
 I learned about Java packages, classes, methods, access modifiers, non access modifiers, variables, primitive variable types, and scopes.  After that I spent some time reading the project skeleton and making sure I understand the flow of it and what is being asked.
 
-# **Vijaya**
+# **Vijaya Daram**
 Yesterday i have gone through once our ERS project. and our notes studied. Today and weekend will study this whole week training session.
 
