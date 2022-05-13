@@ -5,4 +5,4 @@ The final project sprint went well. The main functionalities of the front end ar
 
 
 # **Vijaya Daram**
-ERS Application went good. In this application Employer and Finance manager can  raise request request. Only Finance Manager can update the request. Those all functionalites and backend also working correctly. In future sprint few more functionalites will implement and frontend will make it user friendly. I am satisfied with my work.
+Development of ERS Application went good. In this application, employees with role Employee and Finance manager can  view and raise reimbursement requests, and employees with role as Finance Manager only can approve or deny the reimbursement requests. For the application, the front end GUI and Those all functionalites and backend also working correctly. In future sprint few more functionalites will implement and frontend will make it user friendly. I am satisfied with my work.
