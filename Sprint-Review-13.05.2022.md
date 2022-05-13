@@ -1,0 +1,8 @@
+
+
+# **Andres Pereira**
+The final project sprint went well. The main functionalities of the front end are working. The user and finance managers are able to login, view tickets, create tickets and view users. The backend functionality is also working correctly, with some of the tests not passing when unexpected inputs are given. Overall the application is working as it was supposed to. In a future sprint, I would fix the issues with the tests not passing, and I would also add more styling to the webpage so it looks nicer and more user friendly, including pop ups when an error occurs. I am satisfied with my work and I enjoyed working on all of the stages of this application.
+
+
+# **Vijaya Daram**
+ERS Application went good. In this application Employer and Finance manager can  raise request request. Only Finance Manager can update the request. Those all functionalites and backend also working correctly. In future sprint few more functionalites will implement and frontend will make it user friendly. I am satisfied with my work.
